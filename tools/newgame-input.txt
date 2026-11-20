@@ -1,0 +1,24 @@
+wait 45000
+tap 97 187
+wait 30000
+tap 1133 322
+wait 5000
+tap 1133 442
+wait 5000
+tap 1133 562
+wait 5000
+shot $OUT_squad.png
+tap 1063 693
+wait 5000
+tap 803 402
+wait 5000
+tap 703 488
+wait 60000
+shot $OUT_intro.png
+key 27
+wait 50000
+shot $OUT_1.png
+wait 40000
+shot $OUT_2.png
+wait 40000
+shot $OUT_3.png

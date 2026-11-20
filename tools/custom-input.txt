@@ -1,0 +1,6 @@
+wait 45000
+tap 97 187
+wait 30000
+tap 187 222
+wait 10000
+shot $OUT_create.png

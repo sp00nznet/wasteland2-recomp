@@ -1,0 +1,8 @@
+{
+  "_comment": "Known copies of the game, keyed by the SHA-256 of WL2_Data/Managed/Assembly-CSharp.dll. The Director's Cut (Unity 5) is a different game build and isn't supported yet.",
+  "4e70e7e2ecba68454b14eea14ad4975d9563bf3cdf229ff2603b93f3e45c4547": {
+    "id": "steam-classic",
+    "store": "steam",
+    "appid": "240760"
+  }
+}

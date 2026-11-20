@@ -1,0 +1,4 @@
+wait 50000
+click 1104 878
+wait 15000
+shot G:\recomp\pc\wasteland2-recomp\work\run5_menu.png
