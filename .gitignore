@@ -2,3 +2,4 @@ game/
 work/
 setup.log
 *.reg
+__pycache__/
