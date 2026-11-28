@@ -68,12 +68,27 @@ def sha256(path):
 
 # ---- 1. prerequisites ----
 
+def refresh_path():
+    """PATH as the registry has it now. A tool winget just installed is on the
+    machine's PATH, not on this process's: Windows copied that at its start."""
+    parts = []
+    for root, key in ((winreg.HKEY_LOCAL_MACHINE, r"SYSTEM\CurrentControlSet\Control\Session Manager\Environment"),
+                      (winreg.HKEY_CURRENT_USER, r"Environment")):
+        try:
+            with winreg.OpenKey(root, key) as k:
+                parts.append(os.path.expandvars(winreg.QueryValueEx(k, "Path")[0]))
+        except OSError:
+            pass
+    os.environ["PATH"] = os.pathsep.join(parts + [os.environ.get("PATH", "")])
+
+
 def winget(pkg, what, size):
     if not ask(f"{what} is missing. Install it with winget ({pkg}, about {size})?"):
         fail(f"{what} is needed. Install it, then run Setup again.")
     r = run(["winget", "install", "-e", "--id", pkg, "--accept-package-agreements", "--accept-source-agreements"])
     if r.returncode:
         fail(f"winget couldn't install {what}. Install it by hand, then run Setup again.")
+    refresh_path()
 
 
 def check_prereqs():
