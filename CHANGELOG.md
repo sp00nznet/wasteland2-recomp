@@ -7,6 +7,9 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Added
+- `launcher/launcher.json` and a hand-run installer workflow for
+  recomp-launcher (a private repo: `workflow_dispatch` only, REPO_RULES
+  section 8).
 - Wasteland 2, the Steam Classic build (Unity 4.5.5f1, 32-bit), on netrecomp's
   `wasteland2` branch: 158,278 of 158,289 methods lift and the generated C
   compiles.
@@ -28,4 +31,8 @@ All notable changes to this project are documented here. The format follows
 - README in the house order; CHANGELOG and ROADMAP added.
 
 ### Fixed
+- `Setup.cmd` returns `tools\setup.py`'s exit code, and under recomp-launcher
+  (`RECOMP_LAUNCHER=1`) it waits for no key and installs Python without
+  asking: it always paused at the end and always exited 0, so a failed setup
+  looked like a finished one.
 - LICENSE names the same copyright holder as the other repos.

@@ -1,0 +1,26 @@
+{
+  "title": "Wasteland 2",
+  "repo": "sp00nznet/wasteland2-recomp",
+  "accent": "#a0522d",
+  "note": {
+    "windows": "Your copy is copied into the build folder first (about 20 GB). The first build takes a while: the lift, then compiling mono.dll. Python, the .NET 8 SDK, LLVM, Git and the Visual Studio Build Tools are installed if they are missing, and Windows asks for permission. Play with the Steam client running."
+  },
+  "game": {
+    "name": "Wasteland 2 (Steam, the original release)",
+    "files": [
+      "WL2_Data/Managed/Assembly-CSharp.dll"
+    ],
+    "steam": "Wasteland 2/Build"
+  },
+  "setup": {
+    "windows": [
+      "cmd",
+      "/c",
+      "Setup.cmd",
+      "--yes",
+      "--game",
+      "{game}"
+    ]
+  },
+  "play": "Play *.cmd"
+}

@@ -28,6 +28,13 @@ build installed. Nothing from the game is in this repository or downloaded for
 you; everything is built on your machine from your copy, into gitignored
 folders.
 
+### The installer
+
+Not offered yet. The installer (recomp-launcher) downloads this repository
+from GitHub as it builds, so it needs the repository to be public;
+`launcher/launcher.json` and the **installer** workflow (run by hand) are
+ready for then. Until then, use the setup script.
+
 ### The setup scripts
 
 1. Download this repository (the green **Code** button, then **Download ZIP**)
@@ -39,7 +46,9 @@ folders.
    result into that copy; your install is never changed.
 3. Run **`Play Wasteland 2 (steam-classic).cmd`** with the Steam client running.
 
-Rerun `Setup.cmd` after a failure: finished steps are skipped.
+`Setup.cmd --game <folder>` names the copy, and `--yes` installs what is
+missing without asking. Rerun `Setup.cmd` after a failure: finished steps
+are skipped.
 
 ### Building by hand
 
