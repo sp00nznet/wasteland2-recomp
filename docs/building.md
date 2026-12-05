@@ -28,7 +28,7 @@ set NR_DATA_DIR=dir             saves, settings and every special folder go unde
 
 ### Test runs on a hidden desktop
 
-`tools\hiddenrun.py` runs the copy on a private desktop (nothing appears on your screens and
+`tools\hiddenrun.py` runs the copy on a hidden desktop (nothing appears on your screens and
 focus is never taken), muted, with scripted input, and has the game save screenshots itself:
 
 ```

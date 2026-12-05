@@ -7,7 +7,7 @@ Steps, each skipped when already done, so a rerun resumes:
   2. find your copy of the game: --game, or the Steam library
   3. identify it by the hash of Assembly-CSharp.dll
   4. copy it to game\<version>\ (your Steam install is never modified)
-  5. get netrecomp, branch wasteland2 (NETRECOMP, ../netrecomp-wl2 or ../netrecomp)
+  5. get netrecomp, branch wasteland2 (NETRECOMP, ../netrecomp-wl2, or a clone)
   6. recompile the managed code to C: work\<version>\gen
   7. compile mono.dll: work\<version>\mono.dll
   8. install it into game\<version>\WL2_Data\Mono (the original is kept as mono.dll.orig)
@@ -181,7 +181,8 @@ def copy_game(src, ver):
 
 def get_netrecomp():
     say("[5/9] Getting netrecomp")
-    for d in [os.environ.get("NETRECOMP"), os.path.join(os.path.dirname(ROOT), "netrecomp-wl2"), os.path.join(os.path.dirname(ROOT), "netrecomp"), os.path.join(ROOT, "tools", "netrecomp")]:
+    # Not ../netrecomp: that is often main, or another game's branch.
+    for d in [os.environ.get("NETRECOMP"), os.path.join(os.path.dirname(ROOT), "netrecomp-wl2"), os.path.join(ROOT, "tools", "netrecomp")]:
         if d and os.path.exists(os.path.join(d, "tools", "build.py")):
             say(f"  using {d}")
             return d

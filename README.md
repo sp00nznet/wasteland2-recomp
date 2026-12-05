@@ -28,12 +28,17 @@ build installed. Nothing from the game is in this repository or downloaded for
 you; everything is built on your machine from your copy, into gitignored
 folders.
 
-### The installer
+### The installer (easiest)
 
-Not offered yet. The installer (recomp-launcher) downloads this repository
-from GitHub as it builds, so it needs the repository to be public;
-`launcher/launcher.json` and the **installer** workflow (run by hand) are
-ready for then. Until then, use the setup script.
+1. Download `Wasteland2-Recomp-Installer-windows-x64.exe` from the
+   **[latest release](https://github.com/sp00nznet/wasteland2-recomp/releases)**.
+2. Open it. It finds Wasteland 2 in your Steam library (the Classic build in
+   `Wasteland 2\Build`), or you point it at the folder.
+3. Press **Build my recomp**, and when it's done, **Play** (with the Steam
+   client running).
+
+It runs the setup script below for you: the same tools and the same copy into
+`game\<version>\`. Windows only.
 
 ### The setup scripts
 
@@ -58,7 +63,7 @@ that leave your saves and settings alone are in
 
 ## Status
 
-**v0.1.0-dev, pre-alpha.** In game: New Game, squad recruitment, custom
+**v0.1.0, pre-alpha.** In game: New Game, squad recruitment, custom
 character creation, the intro movie and the first area (Ranger Citadel).
 Combat, saving and the rest of the game have not been tried.
 
